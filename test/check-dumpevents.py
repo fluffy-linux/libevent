@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/sw/python/bin/python3
 #
 # Post-process the output of test-dumpevents and check it for correctness.
 #

@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 MAKE=make
 if command -v gmake >/dev/null 2>/dev/null; then

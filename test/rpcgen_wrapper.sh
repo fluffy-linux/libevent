@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # libevent rpcgen_wrapper.sh
 # Transforms event_rpcgen.py failure into success for make, only if
 # regress.gen.c and regress.gen.h already exist in $srcdir.  This

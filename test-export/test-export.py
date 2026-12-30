@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/sw/python/bin/python3
 #
 # Check if find_package(Libevent COMPONENTS xxx) can get the correct library.
 # Note: this script has only been tested on python3.

@@ -16447,7 +16447,7 @@ else
   BUILD_MIDIPIX_FALSE=
 fi
 
- if test x$bwin32 = xtrue || test x$cygwin = xtrue || test x$midipix = xtrue; then
+ if true; then
   BUILD_WITH_NO_UNDEFINED_TRUE=
   BUILD_WITH_NO_UNDEFINED_FALSE='#'
 else

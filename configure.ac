@@ -345,7 +345,8 @@ fi
 AM_CONDITIONAL(BUILD_WIN32, test x$bwin32 = xtrue)
 AM_CONDITIONAL(BUILD_CYGWIN, test x$cygwin = xtrue)
 AM_CONDITIONAL(BUILD_MIDIPIX, test x$midipix = xtrue)
-AM_CONDITIONAL(BUILD_WITH_NO_UNDEFINED, test x$bwin32 = xtrue || test x$cygwin = xtrue || test x$midipix = xtrue)
+dnl Everywhere, not on Windows alone: the libraries beside libevent_core link it.
+AM_CONDITIONAL(BUILD_WITH_NO_UNDEFINED, true)
 
 if test x$bwin32 = xtrue; then
   AC_HAVE_LIBRARY([ws2_32])
